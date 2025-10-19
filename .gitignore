@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+.env.local
+.idea/
+.vscode/
+*.log
+files/
+files.zip
+archives/
+*.swp
+.DS_Store
